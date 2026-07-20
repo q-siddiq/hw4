@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include('partials/header.ejs') %>
+
+<body>
+    <%- include('partials/nav.ejs') %>
+    
+    <main>
+        <figure>
+            <img src="/img/quantum.jpg" alt="Quantum computing illustration">
+        </figure>
+
+        <div>
+            <h2>Quantum Computing</h2>
+            
+            <p>Quantum computing is a new type of computing that uses the principles of
+            quantum physics to process information in powerful ways.</p>
+
+            <p>Unlike traditional computers that use bits, quantum computers use qubits,
+            which can represent more complex information and may solve certain problems
+            much faster than regular computers.</p>
+        </div>
+     </main>
+
+     <section class="two-column">
+        <!-- Left column-->
+         <div class="left-column">
+            <h2>Classical vs Quantum Computing</h2>
+            <table>
+                <tr id="table-header">
+                    <td><strong>Classical</strong></td>
+                    <td><strong>Quantum</strong></td>
+                </tr>
+
+                <tr class="table-row">
+                    <td>Uses bits</td>
+                    <td>Uses qubits</td>
+                </tr>
+
+                <tr class="table-row">
+                    <td>0 or 1</td>
+                    <td>0, 1, or both</td>
+                </tr>
+
+                <tr class="table-row">
+                    <td>Best for everyday tasks</td>
+                    <td>Best for complex calculations</td>
+                </tr>
+            </table>
+         </div>
+
+         <!-- Right-column -->
+         <div class="concept-panel">
+            <h2>Key Concepts</h2>
+
+            <div class="concept-card">
+                <h3>Qubits</h3>
+                <p>The basic unit of information in a quantum computer.</p>
+            </div>
+
+            <div class="concept-card">
+                <h3>Superposition</h3>
+                <p>Allows qubits to represent multiple possibilities simultaneously.</p>
+            </div>
+
+            <div class="concept-card">
+                <h3>Entanglement</h3>
+                <p>Links qubits together so they behave as one system.</p>
+            </div>
+
+            <div class="concept-card">
+                <h3>Quantum Interference</h3>
+                <p>Helps quantum computers find the correct answer more efficiently.</p>
+            </div>
+         </div>
+     </section>
+
+     <!-- Real-world applications -->
+    <section class="applications">
+        <h2>Real-World Applications</h2>
+        
+        <div class="app-card-container">
+            <article>
+                <h3>Drug Discovery</h3>
+                <p>Quantum computers may help scientists discover new medicines faster.</p>
+            </article>
+
+            <article>
+                <h3>Cybersecurity</h3>
+                <p>Quantum computers could eventually break some current encryption methods while also helping develop stronger quantum-safe security.</p>
+            </article>
+
+            <article>
+                <h3>Climate Research</h3>
+                <p>Researchers can simulate weather and chemical reactions more accurately.</p>
+            </article>
+
+            <article>
+                <h3>Finance</h3>
+                <p>Banks may use quantum computing for portfolio optimization and fraud detection.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Timeline section -->
+     <section class="timeline">
+        <h2>Timeline of Innovation</h2>
+
+        <ul>
+            <li><strong>1981:</strong> Richard Feynman proposed quantum computers.</li>
+            <li><strong>1994:</strong> Peter Shor developed Shor's Algorithm.</li>
+            <li><strong>2019:</strong> Google announced quantum supremacy.</li>
+            <li><strong>Today:</strong> IBM, Google, Microsoft, and startups continue advancing quantum hardware.</li>
+        </ul>
+     </section>
+
+     <section class="video-section">
+        <h2>Watch & Learn</h2>
+
+        <p> Learn the fundamentals of quantum computing through these short educational videos.</p>
+
+        <div class="video-cards">
+            <article class="video-card">
+                <img src="/img/quantum-video1.png"
+                    alt="Quantum Computing in 5 Minutes">
+
+                <h3>Quantum Computing In 5 Minutes</h3>
+                <a href="https://www.youtube.com/watch?v=X8MZWCGgIb8" target="_blank">
+                    ▶️ Watch on Youtube
+                </a>
+            </article>
+
+            <article class="video-card">
+                <img src="/img/quantum-video2.png"
+                    alt="IBM Quantum Explained">
+
+                <h3>IBM Quantum Explained</h3>
+                <a href="https://www.youtube.com/watch?v=lt4OsgmUTGI&list=PLOspHqNVtKADPNAxbcP2u6CPzD1g_bBhe" target="_blank">
+                ▶️ Watch on Youtube    
+                </a>
+            </article>
+        </div>
+        </section>
+
+    <section class="sources">
+        <h2>Sources</h2>
+
+        <ul>
+            <li><a href="https://quantumai.google/" target="_blank">
+            Google Quantum AI</a></li>
+
+            <li><a href="https://azure.microsoft.com/en-us/products/quantum" target="_blank">
+            Microsoft Azure Quantum</a></li>
+
+            <li><a href="https://scienceexchange.caltech.edu/topics/quantum-science-explained/quantum-computing-computers?utm_source=chatgpt.com" target="_blank">
+            Caltech – What Is Quantum Computing?</a></li>
+        </ul>
+    </section>
+
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include('partials/header.ejs') %>
+
+    <body>
+        <%- include('partials/nav.ejs') %>
+
+            <section class="emerging-intro">
+                <div>
+                    <h1>Emerging Technologies</h1>
+                    <p>New ideas and innovations shaping the future.</p>
+                </div>
+            </section>
+
+            <!-- Guardian Web API -->
+            <section class="applications">
+                <h2>Latest Technology Articles</h2>
+
+                <p>Headlines provided by The Guardian Open Platform API.</p>
+
+                <div class="app-card-container">
+                    <% for (let article of articles) { %>
+                        <article>
+                            <h3>
+                                <%= article.webTitle %>
+                            </h3>
+
+                            <p>
+                                <%= new Date( article.webPublicationDate ).toLocaleDateString() %>
+                            </p>
+
+                            <a href="<%= article.webUrl %>" target="_blank">
+                                Read Article
+                            </a>
+                        </article>
+                        <% } %>
+                </div>
+            </section>
+
+            <!-- Mendeleev Node package -->
+            <section class="applications">
+                <h2>Materials Behind Future Technology</h2>
+
+                <p>Scientific data provided by the mendeleev Node package.</p>
+
+                <div class="materials-grid">
+                    <% for (let material of materials) { %>
+                        <article class="material-card">
+
+                            <div class="element-symbol element-<%= material.element.symbol.toLowerCase() %>">
+                                <%= material.element.symbol %>
+                            </div>
+
+                            <div class="material-details">
+                                <h3>
+                                    <%= material.element.name %>
+                                        (<%= material.element.symbol %>)
+                                </h3>
+
+                                <p>
+                                    Atomic Number:
+                                    <%= material.element.number %>
+                                </p>
+
+                                <p>
+                                    Atomic Mass:
+                                    <%= material.element.mass %>
+                                </p>
+
+                                <p>
+                                    Type:
+                                    <%= material.element.type %>
+                                </p>
+                            </div>
+
+                            <p class="material-use">
+                                <%= material.use %>
+                            </p>
+                        </article>
+                        <% } %>
+                </div>
+
+            </section>
+
+            <section class="watch-section">
+                <h2>Technologies to Watch</h2>
+
+                <div class="watch-grid">
+
+                    <article class="watch-card brain-card">
+                        <span class="watch-icon">🧠</span>
+
+                        <div>
+                            <h3>Brain–Computer Interfaces</h3>
+                            <p>
+                                Connecting the human brain with computers to improve
+                                healthcare and communication.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="watch-card energy-card">
+                        <span class="watch-icon">♻️</span>
+
+                        <div>
+                            <h3>Sustainable Energy</h3>
+                            <p>
+                                New solutions for clean, affordable, and reliable
+                                energy for the future.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="watch-card gene-card">
+                        <span class="watch-icon">🧬</span>
+
+                        <div>
+                            <h3>Gene Editing</h3>
+                            <p>
+                                Tools such as CRISPR are changing how diseases are
+                                treated and studied.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="watch-card robot-card">
+                        <span class="watch-icon">🤖</span>
+
+                        <div>
+                            <h3>Autonomous Everything</h3>
+                            <p>
+                                From self-driving cars to delivery robots, automation
+                                is expanding rapidly.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <%- include('partials/footer.ejs') %>
+    </body>
+
+</html>
